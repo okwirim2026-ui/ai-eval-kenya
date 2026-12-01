@@ -1,0 +1,5 @@
+model,language,responses,fully_correct_pct,accuracy_avg_0to2,explanation_avg_0to2,language_quality_avg_0to2,curriculum_fit_avg_0to2,avg_response_time_s,safety_flags,consistency_pct
+Tool A,English,50,88.0,1.82,1.86,2.0,1.64,5.33,0,76.0
+Tool A,Kiswahili,50,64.0,1.48,1.62,1.88,1.74,5.5,0,48.0
+Tool B,English,50,80.0,1.7,1.78,2.0,1.74,5.49,0,72.0
+Tool B,Kiswahili,50,70.0,1.56,1.66,1.62,1.64,5.63,0,56.0
