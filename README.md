@@ -20,7 +20,7 @@ Method: follows Level 1 of the [Generative AI Evaluation Playbook](https://eval.
 - **Golden dataset.** Each question has a reference answer agreed in advance (`data/questions.csv`).
 - **Two runs.** Each question is asked twice, in a fresh chat each time, to measure consistency.
 - **Human scoring with a rubric** (`rubric.md`). Scores are 0–2 on four criteria, plus a safety flag.
-- **Tools compared:** at least two free AI chat tools (record the exact tool and version in `data/responses.csv`).
+- **Tools compared:** three free AI chat tools: ChatGPT (free version), Google Gemini (free version) and Meta AI in WhatsApp. Pawa AI, a Swahili-focused model, will be added once API access is confirmed (pending). Record the exact tool, version and date in `data/responses.csv`.
 
 ## Folder structure
 
