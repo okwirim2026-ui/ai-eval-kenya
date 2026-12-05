@@ -57,6 +57,12 @@ python src/analyze.py --demo
 
 All 25 question pairs are original items written for this project, each based on a specific learning outcome in the KICD Junior School Grade 7 Mathematics and Integrated Science curriculum designs (2024 revision). No KICD/KNEC exam items, learners, schools or personal data are used. Questions were checked by a Kiswahili-speaking teacher before data collection [add name/date after review].
 
+## Related work
+
+- Boos, M., Lelièvre, M., You, S., Dodge, E., Murray, T., Mwangi, E. N., Vasselli, J. and Garrod, O. (2026). *From Linguistic Knowledge to Decodable Text: A Benchmark Ladder for Kiswahili Literacy.* NeurIPS 2026, GlobalSouthAI affinity event (IDinsight and Fab AI). A Kiswahili benchmark aligned with Kenya's Tusome early-reading curriculum, scored with automated word-level checks; it reports a large gap between frontier models and smaller, deployable ones. [Abstract](https://neurips.cc/virtual/2026/loc/sydney/162754) · [Project page](https://decodability-checker.idinsight.io/)
+
+This project complements that work: it covers Grade 7 maths and science rather than early reading, and uses human rubric scoring of accuracy and explanation quality rather than automated checks.
+
 ## Limitations
 
 - Small sample; results show patterns, not definitive rankings.
